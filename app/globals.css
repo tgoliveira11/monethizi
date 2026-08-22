@@ -203,16 +203,6 @@ body {
   -webkit-background-clip: text;
 }
 
-.hero p {
-  margin: 1.5rem auto 0;
-  color: #b0bbce;
-  font-size: clamp(0.82rem, 2.5vw, 0.98rem);
-  font-weight: 350;
-  line-height: 1.65;
-  letter-spacing: 0.015em;
-  text-shadow: 0 3px 18px #000;
-}
-
 .site-footer {
   padding-bottom: 1.15rem;
   color: #6f7c91;
@@ -256,7 +246,6 @@ body {
 @media (max-height: 580px) {
   .hero { padding-block: 2rem; }
   .hero h1 { font-size: clamp(2.5rem, 12vh, 5rem); }
-  .hero p { margin-top: 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
