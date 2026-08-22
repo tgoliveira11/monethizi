@@ -32,12 +32,6 @@ export default function Home() {
           Something is
           <span>taking shape.</span>
         </h1>
-
-        <p>
-          This domain is reserved.
-          <br />
-          Return soon.
-        </p>
       </section>
 
       <footer className="site-footer">

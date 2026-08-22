@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'Monethizi — Domain Reserved',
-  description: 'Monethizi is taking shape. This domain is reserved.',
+  description: 'Something is taking shape.',
   icons: {
     icon: '/favicon.png',
   },
